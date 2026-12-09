@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0011-container-with-most-water) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0283-move-zeroes) |
 ## Hash Table
@@ -19,6 +20,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0268-missing-number) |
 ## Bit Manipulation
 |  |
@@ -32,6 +34,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0011-container-with-most-water) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0283-move-zeroes) |
 ## Greedy
 |  |
