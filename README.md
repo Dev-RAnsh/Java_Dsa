@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0015-3sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0283-move-zeroes) |
@@ -29,11 +30,13 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0015-3sum) |
 | [0268-missing-number](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0015-3sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0283-move-zeroes) |
 ## Greedy
