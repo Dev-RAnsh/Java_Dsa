@@ -13,6 +13,7 @@
 | [0268-missing-number](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0287-find-the-duplicate-number) |
+| [0881-boats-to-save-people](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
@@ -41,6 +42,7 @@
 | [0018-4sum](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0075-sort-colors) |
 | [0268-missing-number](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0268-missing-number) |
+| [0881-boats-to-save-people](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0977-squares-of-a-sorted-array) |
 ## Two Pointers
 |  |
@@ -54,11 +56,13 @@
 | [0283-move-zeroes](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0287-find-the-duplicate-number) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0345-reverse-vowels-of-a-string) |
+| [0881-boats-to-save-people](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0977-squares-of-a-sorted-array) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0011-container-with-most-water) |
+| [0881-boats-to-save-people](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0881-boats-to-save-people) |
 ## Quicksort
 |  |
 | ------- |
@@ -84,4 +88,8 @@
 |  |
 | ------- |
 | [1518-water-bottles](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/1518-water-bottles) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
