@@ -13,6 +13,7 @@
 | [0268-missing-number](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0287-find-the-duplicate-number) |
+| [0977-squares-of-a-sorted-array](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -40,6 +41,7 @@
 | [0018-4sum](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0075-sort-colors) |
 | [0268-missing-number](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0268-missing-number) |
+| [0977-squares-of-a-sorted-array](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0977-squares-of-a-sorted-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -52,6 +54,7 @@
 | [0283-move-zeroes](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0287-find-the-duplicate-number) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0345-reverse-vowels-of-a-string) |
+| [0977-squares-of-a-sorted-array](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0977-squares-of-a-sorted-array) |
 ## Greedy
 |  |
 | ------- |
