@@ -21,6 +21,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0268-missing-number) |
+| [1518-water-bottles](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/1518-water-bottles) |
 ## Binary Search
 |  |
 | ------- |
@@ -76,4 +77,8 @@
 | ------- |
 | [0165-compare-version-numbers](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0165-compare-version-numbers) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0345-reverse-vowels-of-a-string) |
+## Simulation
+|  |
+| ------- |
+| [1518-water-bottles](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/1518-water-bottles) |
 <!---LeetCode Topics End-->
