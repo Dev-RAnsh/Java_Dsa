@@ -13,12 +13,14 @@
 | [0268-missing-number](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0287-find-the-duplicate-number) |
+| [0560-subarray-sum-equals-k](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0560-subarray-sum-equals-k) |
 | [0881-boats-to-save-people](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0268-missing-number) |
+| [0560-subarray-sum-equals-k](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0560-subarray-sum-equals-k) |
 ## Math
 |  |
 | ------- |
@@ -92,4 +94,8 @@
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0881-boats-to-save-people) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
