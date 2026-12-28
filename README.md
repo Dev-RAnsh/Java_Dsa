@@ -15,6 +15,7 @@
 | [0283-move-zeroes](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0287-find-the-duplicate-number) |
 | [0560-subarray-sum-equals-k](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0560-subarray-sum-equals-k) |
+| [0566-reshape-the-matrix](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0566-reshape-the-matrix) |
 | [0881-boats-to-save-people](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
@@ -90,6 +91,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0566-reshape-the-matrix](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0566-reshape-the-matrix) |
 | [1518-water-bottles](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/1518-water-bottles) |
 ## Timsort
 |  |
@@ -100,4 +102,8 @@
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0560-subarray-sum-equals-k) |
+## Matrix
+|  |
+| ------- |
+| [0566-reshape-the-matrix](https://github.com/Dev-RAnsh/Java_Dsa/tree/master/0566-reshape-the-matrix) |
 <!---LeetCode Topics End-->
